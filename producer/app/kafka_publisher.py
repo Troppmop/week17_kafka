@@ -21,7 +21,7 @@ def send(data):
     value = json.dumps(data).encode("utf-8")
 
     producer.produce(
-        topic="orders",
+        topic="suspicious",
         value=value,
         callback=delivery_report
     )

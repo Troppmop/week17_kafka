@@ -10,8 +10,9 @@ services:
     container_name: mysql
     restart: always
     image: mysql:latest
+    ports:
+      - '8001:8001'
     environment:
-      MYSQL_ROOT_PASSWORD: 'test_pass' # TODO: Change this
       MYSQL_USER: 'test'
       MYSQL_PASS: 'pass'
     volumes:
